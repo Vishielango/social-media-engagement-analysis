@@ -3,6 +3,7 @@
 An independent project analysing engagement across 5,000 social media posts using Python, Excel/Google Sheets and Looker Studio.
 
 **Live dashboard:** https://datastudio.google.com/u/0/reporting/19dee44f-c48f-45e5-893d-862a377145e0/page/7PbEG
+
 **Dataset:** https://www.kaggle.com/datasets/atharvasoundankar/viral-social-media-trends-and-engagement-analysis (appears to be synthetic: values are evenly spread, unlike real social media data; Jan 2022 to Dec 2023)
 
 ## What I wanted to find out
@@ -39,5 +40,5 @@ Python (Pandas), Google Colab, Excel / Google Sheets (pivot tables), Looker Stud
 ## Limitations
 The data appears to be synthetic, so the findings describe this sample only and should not be treated as real-world benchmarks.
 ## Files
-- `marketing_projects.ipynb`: data cleaning and analysis
+- `marketing_project.ipynb`: data cleaning and analysis
 - `Social Media Engagement Dashboard.jpeg`: dashboard images
