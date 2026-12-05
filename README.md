@@ -1,5 +1,7 @@
 # Social Media Engagement Analytics Dashboard
 
+![Dashboard](Social%20Media%20Engagement%20Dashboard.jpeg)
+
 An independent project analysing engagement across 5,000 social media posts using Python, Excel/Google Sheets and Looker Studio.
 
 **Live dashboard:** https://datastudio.google.com/u/0/reporting/19dee44f-c48f-45e5-893d-862a377145e0/page/7PbEG
@@ -19,7 +21,7 @@ Python (Pandas), Google Colab, Excel / Google Sheets (pivot tables), Looker Stud
    - Engagement = likes + comments + shares
    - Engagement rate = engagement / views x 100
    - The dataset has no reach column, so I used views as a proxy for reach.
-4. **Checked my work in two tools.** The Google Sheets pivot table and the Pandas groupby gave the same averages.
+4. **Checked my work in two tools.** Average likes by content type matched between a Google Sheets pivot table and a Pandas groupby.
 5. **Built the dashboard** in Looker Studio.
 
 ## Findings
@@ -35,10 +37,11 @@ Python (Pandas), Google Colab, Excel / Google Sheets (pivot tables), Looker Stud
 1. **Test before changing anything.** Run A/B tests: the same post on Wednesday vs Sunday, the same creative on Instagram vs TikTok, and #Viral vs #Fitness with identical content.
 2. **Track real reach.** Collect true reach, impressions, saves and link clicks instead of using views as a stand-in.
 3. **Connect engagement to results.** Add conversion or sign-up data to see which content drives business outcomes, not just reactions.
-4. **Repeat on real data.** This sample is synthetic. I would run the same workflow on real account data and test for statistical significance before making decisions.
+4. **Repeat on real data.** This sample appears to be synthetic. I would run the same workflow on real account data and test for statistical significance before making decisions.
 
 ## Limitations
 The data appears to be synthetic, so the findings describe this sample only and should not be treated as real-world benchmarks.
+
 ## Files
 - `marketing_project.ipynb`: data cleaning and analysis
-- `Social Media Engagement Dashboard.jpeg`: dashboard images
+- `Social Media Engagement Dashboard.jpeg`: screenshot of the final dashboard
